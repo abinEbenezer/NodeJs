@@ -1,0 +1,30 @@
+{
+    "name": "truewish/ship-next",
+    "authors": [
+        {
+            "name": "Amit Kumar",
+            "email": "email@email.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^5.4",
+        "zendframework/zend-config": "~2.3",
+        "zendframework/zend-http": "~2.3",
+        "mpdf/mpdf": "^8.0",
+        "picqer/php-barcode-generator": "^0.3.0",
+        "php-amqplib/php-amqplib": "^2.10",
+        "razorpay/razorpay": "2.*",
+        "automattic/woocommerce": "^3.0",
+        "monolog/monolog": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "application/"
+        }
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}

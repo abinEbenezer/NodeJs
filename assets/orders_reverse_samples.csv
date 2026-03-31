@@ -1,0 +1,2 @@
+Order ID,Payment Type,Tags,First Name,Last Name,Address 1,Address 2,Phone,Alternate phone,City,State,Pincode,Weight(gm),Length(cm),Height(cm),Breadth(cm),Categories,Product,SKU/IMEI/EAN/Bar Code,Quantity,Price,QC Check,Usage,Damage,Brand Check,Brand Name,Product Size,Product Size Value,Product Colour,Product Colour Value,Image1,Image2,Image3,Image4
+1234,REVERSE,,test,test,Link Road,Pune office,9999999999,999999999,Pune,Maharastra,111045,100,10,11,12,Clothing / Apparel,Red Colour Shirt,SKU001,1,300,yes,yes/no,yes/no,yes/no,Nike,yes/no,M,yes/no,Black,,,,

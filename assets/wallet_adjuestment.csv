@@ -1,0 +1,11 @@
+Seller Id,Adjustment For,Txn Ref,Adjustment Type,Ref No,Amount,Remarks
+6046,Recharge - Razorpay,,credit,txn_id,100,Credit Applied For Payment Ref#razorpayid
+6046,Recharge - NEFT,,credit,txn_id,100,Credit Applied For Payment NEFT#id
+6046,COD Adjustment,,debit or credit,shipment_id or txn_id,100,Frieght Deductions From COD Remittance
+6046,Recharge - Volume Discount,,debit or credit,txn_id,100,VD against #
+6046,Shipment,freight,debit or credit,shipment_id,500,Freight Charges
+6046,Shipment,cod,debit or credit,shipment_id,100,COD Charges
+6046,Shipment,rto_freight,debit or credit,shipment_id,100,RTO Freight Charges
+6046,Shipment,extra_weight,debit or credit,shipment_id,100,Extra Weight Charges Applied
+6046,Shipment,rto_extra_weight,debit or credit,shipment_id,100,RTO Extra Weight Charges Applied
+6046,rechargepayu,,credit,txn_id,100,Credit Applied For Payment Ref#payuid

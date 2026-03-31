@@ -1,0 +1,1 @@
+Your order <?= $shipment->order_number; ?> from <?= ucwords($shipment->company_name) ?> has been shipped via <?= $shipment->display_name; ?>. Track here: https://<?= !empty($shipment->subdomain) ? $shipment->subdomain . '.' : '' ?>ordr.live/trk/<?= $shipment->awb_number; ?>
